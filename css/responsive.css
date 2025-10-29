@@ -1,0 +1,9 @@
+@media (max-width: 767px) {
+    /* Common Style Start */
+    .main-title { font-size: 18px; line-height: 22px; }
+    /* Common Style End */
+
+    .bogo-offer-main {padding: 20px;}
+    .bogo-offer-block {padding: 20px 15px;}
+    .popular-block .offer-block-title {padding: 10px 0 0;}
+}
